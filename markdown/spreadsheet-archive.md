@@ -19631,7 +19631,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="2" style="
+<td rowspan="3" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -19675,6 +19675,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">weather control, npc spawner, and more</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://anticowl.github.io/horizon-light-studio/">https://anticowl.github.io/horizon-light-studio/</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">freecam, posing, light spawning</td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -19737,7 +19760,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "><a href="https://www.patreon.com/Otis_Inf">https://www.patreon.com/Otis_Inf</a></td>
 </tr>
 <tr>
-<td rowspan="1" style="
+<td rowspan="2" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -19758,6 +19781,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 "></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://anticowl.github.io/horizon-light-studio/">https://anticowl.github.io/horizon-light-studio/</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">freecam, posing, light spawning</td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -32742,7 +32788,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="3" style="
+<td rowspan="4" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -32809,6 +32855,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">Aparently its for the games engine. Should try with other games too.</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://github.com/Raq1/ROTTRFramework">https://github.com/Raq1/ROTTRFramework</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">Better shadows, lod, and a lot more (spawning lights too?)</td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -36313,7 +36382,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="1" style="
+<td rowspan="2" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -36327,6 +36396,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 "><a href="https://www.patreon.com/Otis_Inf">https://www.patreon.com/Otis_Inf</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://www.nexusmods.com/marvelsspiderman2/mods/3174">https://www.nexusmods.com/marvelsspiderman2/mods/3…</a></td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -38664,6 +38756,36 @@ Also, if you happen to have found some mods or tools that you want to include he
     vertical-align: top;
     overflow-wrap: anywhere;
     word-wrap: break-word;
+">Test Drive Unlimited Solar Crown</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://www.nexusmods.com/testdriveunlimitedsolarcrown/mods/24">https://www.nexusmods.com/testdriveunlimitedsolarc…</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td rowspan="1" style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
 ">The Age of Decadence</td>
 <td style="
     padding: 8px;
@@ -38875,6 +38997,36 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">Tools by Hattiwat from the site cinetools.xyz. Password for all files is &quot;CinematicTools&quot; Old source code (isnt the last version): <a href="https://github.com/Hattiwatti/CinematicTools">https://github.com/Hattiwatti/CinematicTools</a></td>
+</tr>
+<tr>
+<td rowspan="1" style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">The Elder Scrolls IV: Oblivion</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://www.nexusmods.com/oblivion/mods/56841">https://www.nexusmods.com/oblivion/mods/56841</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">Photomode</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
 </tr>
 <tr>
 <td rowspan="4" style="
@@ -43909,6 +44061,36 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 "><a href="https://github.com/wotstat/wotstat-map-viewer">https://github.com/wotstat/wotstat-map-viewer</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td rowspan="1" style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">World of Warcraft</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://www.curseforge.com/wow/addons/photomode">https://www.curseforge.com/wow/addons/photomode</a></td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
