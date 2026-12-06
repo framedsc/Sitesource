@@ -6155,6 +6155,36 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
+<td rowspan="1" style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">Call of Duty: Black Ops II</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://github.com/revenantjanu/BO2-MVM">https://github.com/revenantjanu/BO2-MVM</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
 <td rowspan="2" style="
     padding: 8px;
     border: 1px solid #272727;
@@ -7889,7 +7919,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="12" style="
+<td rowspan="13" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -8163,6 +8193,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">hotsampling unlock</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://ghostinthecamera.co.uk/tools/cyberpunk-2077/index.html">https://ghostinthecamera.co.uk/tools/cyberpunk-207…</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -19068,6 +19121,36 @@ Also, if you happen to have found some mods or tools that you want to include he
     vertical-align: top;
     overflow-wrap: anywhere;
     word-wrap: break-word;
+">Helldivers 2</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://github.com/HWG90/DBF_PhotoMode">https://github.com/HWG90/DBF_PhotoMode</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+">freecam, lights, poses, bone control</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td rowspan="1" style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
 ">Hitman 2</td>
 <td style="
     padding: 8px;
@@ -24877,7 +24960,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="2" style="
+<td rowspan="3" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -24921,6 +25004,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">fov edit</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://ghostinthecamera.co.uk/tools/metro-2033-redux/index.html">https://ghostinthecamera.co.uk/tools/metro-2033-re…</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
@@ -27695,7 +27801,7 @@ Also, if you happen to have found some mods or tools that you want to include he
 "></td>
 </tr>
 <tr>
-<td rowspan="3" style="
+<td rowspan="4" style="
     padding: 8px;
     border: 1px solid #272727;
     vertical-align: top;
@@ -27762,6 +27868,29 @@ Also, if you happen to have found some mods or tools that you want to include he
     overflow-wrap: anywhere;
     word-wrap: break-word;
 ">mod menu with freecam</td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
+</tr>
+<tr>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"><a href="https://github.com/le-shark/nfsu2-photomode">https://github.com/le-shark/nfsu2-photomode</a></td>
+<td style="
+    padding: 8px;
+    border: 1px solid #272727;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+"></td>
 <td style="
     padding: 8px;
     border: 1px solid #272727;
